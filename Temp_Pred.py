@@ -12,7 +12,7 @@ st.header('Datos de evaluación')
 def user_input_features():
   City = st.number_input('Ciudad (Acapulco = 0, Acuña = 1, Aguascalientes = 2):', min_value=0, max_value=2, value=1, step=1)
   month = st.number_input('Mes:', min_value=0, max_value=12, value=1, step=1)
-  year = st.number_input('Año:', min_value=1823, max_value=2013, value=2000, step=1)
+  year = st.number_input('Año:', min_value=1800, max_value=2100, value=2000, step=1)
 
   user_input_data = {'year': year,
                      'month': month,
